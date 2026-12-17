@@ -22,58 +22,41 @@ A LPF allows frequencies from 0 to higher cut of frequency, fH. At fH the gain i
 
 # CIRCUIT DIAGRAM: 
 # LOW PASSFILTER
-<img width="836" height="455" alt="image" src="https://github.com/user-attachments/assets/3a6330b3-ff28-4790-b944-50914694b1aa" />
+<img width="836" height="455" alt="image" src="https://github.com/user-attachments/assets/3a6330b3-ff28-4790-b944-50914694b1aa" />\
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/0acc7dde-c966-4458-94a9-7485117531b7" />
+
+
 
 # TABULATION:
-| S.No | Frequency (Hz) | Output Voltage (Volts) | Gain = 20 log (Vo/Vi) (dB) |
-|------|----------------|------------------------|----------------------------|
-| 1    |                |                        |                            |
-| 2    |                |                        |                            |
-| 3    |                |                        |                            |
-| 4    |                |                        |                            |
-| 5    |                |                        |                            |
-| 6    |                |                        |                            |
-| 7    |                |                        |                            |
-| 8    |                |                        |                            |
-| 9    |                |                        |                            |
-| 10   |                |                        |                            |
-| 11   |                |                        |                            |
-| 12   |                |                        |                            |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/a501fc3f-eaf9-446f-bb0e-5d97bd4213df" />
+
 
 # MODEL GRAPH :
 <img width="1005" height="488" alt="image" src="https://github.com/user-attachments/assets/04b8a789-725b-498c-909a-24f3d535bdb1" />
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/8812dfa1-b493-44ab-9875-0555fc5c633b" />
+
 # THEORY 
 # HIGH PASS FILTER
 The frequency at which the magnitude of the gain is 0.707 times the maximum value of gain is called low cut off frequency. Obviously, all frequencies higher than fL are pass band frequencies with the highest frequency determined by the closed –loop band width all of the op- amp.
 # CIRCUIT DIAGRAM:
 # HIGH PASSFILTER
 <img width="888" height="474" alt="image" src="https://github.com/user-attachments/assets/6d46ac56-0e63-434c-b670-627d5ae6b61a" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/8059c478-3368-4b8f-a16a-f519270c540b" />
+
 
 # TABULATION:
-| S.No | Frequency (Hz) | Output Voltage (Volts) | Gain = 20 log (Vo/Vi) (dB) |
-|------|----------------|------------------------|----------------------------|
-| 1    |                |                        |                            |
-| 2    |                |                        |                            |
-| 3    |                |                        |                            |
-| 4    |                |                        |                            |
-| 5    |                |                        |                            |
-| 6    |                |                        |                            |
-| 7    |                |                        |                            |
-| 8    |                |                        |                            |
-| 9    |                |                        |                            |
-| 10   |                |                        |                            |
-| 11   |                |                        |                            |
-| 12   |                |                        |                            |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/15b3fac5-3118-435d-baff-e5a97f87729f" />
+
 
 # MODEL GRAPH :
 <img width="913" height="559" alt="image" src="https://github.com/user-attachments/assets/e5dd4a94-c844-4c4c-889b-7631e30407e6" />
 
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/58693a83-5d2f-4b9c-bec5-12465da2862f" />
+
 # THEORY 
 # BAND PASS FILTER
 A band pass filter has a pass band between two cutoff frequencies fH and fL such that fH > fL. Any input frequency outside this pass band is attenuated. There are two types of band-pass filters. Wide band pass and Narrow band pass filters. We can define a filter as wide band pass if its quality factor Q <10. If Q>10, then we call the filter a narrow band pass filter. A wide band pass filter can be formed by simply cascading high-pass and low-pass sections. The order of band pass filter depends on the order of high pass and low pass sections.
@@ -83,26 +66,15 @@ A band pass filter has a pass band between two cutoff frequencies fH and fL such
 <img width="1068" height="446" alt="image" src="https://github.com/user-attachments/assets/69fd757e-29c8-44c2-abf1-9dda78f9ce09" />
 
 # TABULATION:
-| S.No | Frequency (Hz) | Output Voltage (Volts) | Gain = 20 log (Vo/Vi) (dB) |
-|------|----------------|------------------------|----------------------------|
-| 1    |                |                        |                            |
-| 2    |                |                        |                            |
-| 3    |                |                        |                            |
-| 4    |                |                        |                            |
-| 5    |                |                        |                            |
-| 6    |                |                        |                            |
-| 7    |                |                        |                            |
-| 8    |                |                        |                            |
-| 9    |                |                        |                            |
-| 10   |                |                        |                            |
-| 11   |                |                        |                            |
-| 12   |                |                        |                            |
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/386ce6e4-b671-439d-a0a2-ccf291ca5394" />
+
 
 # MODEL GRAPH :
 <img width="1055" height="537" alt="image" src="https://github.com/user-attachments/assets/1b24ba4f-6fd5-4e79-96c7-5a913eff0217" />
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/4ef67e47-9952-45e3-b8a3-06f482c4a8a4" />
+
 
 # PROCEDURE - (LPF & HPF):
 1.	Connect the circuit as shown in the circuit diagram.
